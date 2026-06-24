@@ -1,4 +1,6 @@
+# ─────────────────────────────────────────────
 # Miscellaneous
+# ─────────────────────────────────────────────
 *.class
 *.log
 *.pyc
@@ -12,34 +14,104 @@
 .swiftpm/
 migrate_working_dir/
 
-# IntelliJ related
+# ─────────────────────────────────────────────
+# OS generated files
+# ─────────────────────────────────────────────
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# ─────────────────────────────────────────────
+# Environment / secrets
+# ─────────────────────────────────────────────
+.env
+.env.*
+*.env
+secrets.json
+secrets.yaml
+secrets.dart
+
+# ─────────────────────────────────────────────
+# IntelliJ / Android Studio
+# ─────────────────────────────────────────────
 *.iml
 *.ipr
 *.iws
 .idea/
 
-# The .vscode folder contains launch configuration and tasks you configure in
-# VS Code which you may wish to be included in version control, so this line
-# is commented out by default.
-#.vscode/
+# ─────────────────────────────────────────────
+# VS Code
+# (comment out the line below if you share
+#  launch.json / tasks.json with your team)
+# ─────────────────────────────────────────────
+.vscode/
 
-# Flutter/Dart/Pub related
+# ─────────────────────────────────────────────
+# Flutter / Dart / Pub
+# ─────────────────────────────────────────────
 **/doc/api/
 **/ios/Flutter/.last_build_id
 .dart_tool/
+.flutter-plugins
 .flutter-plugins-dependencies
 .pub-cache/
 .pub/
 /build/
 /coverage/
 
-# Symbolication related
-app.*.symbols
+# ─────────────────────────────────────────────
+# Generated files
+# ─────────────────────────────────────────────
+*.g.dart
+*.freezed.dart
+*.gr.dart
+*.mocks.dart
 
-# Obfuscation related
+# ─────────────────────────────────────────────
+# Symbolication / obfuscation
+# ─────────────────────────────────────────────
+app.*.symbols
 app.*.map.json
 
-# Android Studio will place build artifacts here
+# ─────────────────────────────────────────────
+# Android
+# ─────────────────────────────────────────────
 /android/app/debug
 /android/app/profile
 /android/app/release
+/android/.gradle/
+/android/local.properties
+/android/key.properties
+*.keystore
+*.jks
+
+# ─────────────────────────────────────────────
+# iOS / macOS
+# ─────────────────────────────────────────────
+**/ios/Pods/
+**/macos/Pods/
+ios/Flutter/flutter_export_environment.sh
+ios/.symlinks/
+**/Podfile.lock
+
+# ─────────────────────────────────────────────
+# Firebase
+# ─────────────────────────────────────────────
+google-services.json
+GoogleService-Info.plist
+firebase_options.dart
+.firebaserc
+firebase.json
+
+# ─────────────────────────────────────────────
+# Test / coverage artefacts
+# ─────────────────────────────────────────────
+coverage/
+lcov.info
