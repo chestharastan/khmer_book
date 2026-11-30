@@ -7,7 +7,7 @@ class GoogleDriveService {
   factory GoogleDriveService() => _instance;
   GoogleDriveService._internal();
 
-  static const _apiKey = 'AIzaSyCW47NeIUSMg9Tzp3DI3zFSvqtoCOxblek';
+  static const _apiKey = String.fromEnvironment('DRIVE_API_KEY');
   static const _baseUrl = 'https://www.googleapis.com/drive/v3';
 
   static const libraryFolderId = '1iDWSeecjU_Hvj7wHQ2TtRxIMWJe_aWW0';

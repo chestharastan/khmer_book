@@ -25,7 +25,7 @@ class BookReaderScreen extends StatefulWidget {
 }
 
 class _BookReaderScreenState extends State<BookReaderScreen> {
-  static const _apiKey = 'AIzaSyCW47NeIUSMg9Tzp3DI3zFSvqtoCOxblek';
+  static const _apiKey = String.fromEnvironment('DRIVE_API_KEY');
 
   final PdfViewerController _pdfController = PdfViewerController();
   double _progress = 0;
