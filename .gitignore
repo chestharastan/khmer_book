@@ -115,3 +115,7 @@ firebase.json
 # ─────────────────────────────────────────────
 coverage/
 lcov.info
+
+# local SDK and tool files
+~/
+.codex

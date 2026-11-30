@@ -11,7 +11,7 @@ class GeminiService {
   GeminiService._internal();
 
   static const _apiKeys = [
-    'AIzaSyA82cLSZigxFe2eQu7y1gZLlXVGE8pHFhU',
+    String.fromEnvironment('GEMINI_API_KEY'),
   ];
 
   final Map<int, DateTime> _exhaustedUntil = {};
